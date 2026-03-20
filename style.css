@@ -1,0 +1,586 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #fafcff;
+    color: #2c3e50;  /* тёмно-серый для текста, глаза не режет */
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* шапка */
+.header {
+    padding: 20px 0;
+    background: white;
+    border-bottom: 1px solid #e0e7ef;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 28px;
+}
+
+.logo-text {
+    font-weight: 600;
+    font-size: 18px;
+    color: #2a6f97;  /* основной синий */
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #2a6f97;
+    border-bottom: 2px solid #2a6f97;
+    padding-bottom: 5px;
+}
+
+/* главный экран */
+.hero {
+    padding: 70px 0;
+    background: linear-gradient(145deg, #eef5ff 0%, #ffffff 100%);
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 52px;
+    font-weight: 800;
+    color: #1e4f73;  /* тёмный синий для заголовков */
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-desc {
+    font-size: 20px;
+    color: #2c3e50;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #2a6f97;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    background: #1e4f73;
+    transform: scale(1.02);
+}
+
+/* заголовки секций */
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e4f73;
+    margin-bottom: 40px;
+    text-align: center;
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #2a6f97;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+/* о фестивале */
+.about {
+    padding: 70px 0;
+    background: white;
+}
+
+.about-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text p {
+    font-size: 17px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.about-img {
+    width: 100%; 
+    height: auto; 
+    border-radius: 24px;
+    overflow: hidden; 
+    background: #e6f0fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-img img {
+    width: 100%;
+    height: 280px; 
+    object-fit: cover; 
+    border-radius: 24px;
+    display: block;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* компетенции */
+.comps {
+    padding: 70px 0;
+    background: #f0f5fa;
+}
+
+.comps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.comp-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 24px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e7ef;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.comp-card::before {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: -50px;
+    width: 120px;
+    height: 120px;
+    background-color: #2a6f97;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+    z-index: -1;
+    opacity: 0.9;
+}
+
+.comp-card:hover::before {
+    transform: scale(8);
+}
+
+.comp-card:hover {
+    border-color: #2a6f97;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(42,111,151,0.15);
+}
+
+.comp-card:hover i,
+.comp-card:hover h3,
+.comp-card:hover p {
+    color: white;
+    transition: color 0.3s;
+}
+
+.comp-card i {
+    font-size: 42px;
+    color: #2a6f97;
+    margin-bottom: 15px;
+    transition: color 0.3s;
+}
+
+.comp-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1e4f73;
+    transition: color 0.3s;
+}
+
+.comp-card p {
+    color: #3a4a5c;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+
+.contacts {
+    padding: 70px 0;
+    background: white;
+}
+
+.contacts-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contacts-info p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contacts-info i {
+    width: 24px;
+    color: #2a6f97;
+    font-size: 20px;
+}
+
+/* фото-блок */
+.photo-block {
+    padding: 60px 0;
+    background: #eef2f7;
+    text-align: center;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 40px auto 0;
+    padding: 0 20px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.photo-caption {
+    margin-top: 20px;
+    color: #4a5c6e;
+    font-style: italic;
+}
+
+/* блок с вопросом и кнопкой */
+.ask-block {
+    text-align: center;
+    padding: 50px 20px;
+    background: #eef2f7;
+    border-radius: 40px;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+}
+
+.ask-block h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e4f73;
+    margin-bottom: 10px;
+}
+
+.ask-block p {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* кнопка VK */
+.vk-btn {
+    display: inline-block;
+    background: #2a6f97;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.vk-btn i {
+    margin-right: 8px;
+    font-size: 20px;
+}
+
+.vk-btn:hover {
+    background: #1e4f73;
+    transform: scale(1.02);
+}
+
+/* подвал */
+.footer {
+    padding: 30px 0;
+    background: #1e4f73;
+    color: #b0c4d9;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* адаптив */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 38px;
+    }
+    
+    .hero-desc {
+        font-size: 18px;
+    }
+    
+    .about-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .contacts-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .menu {
+        display: none;
+    }
+    
+    .header-row {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .photo-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .ask-block {
+        padding: 30px 15px;
+    }
+    
+    .ask-block h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* логотипы в шапке */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* заглушка под лого фестиваля (или реальный лого) */
+.logo-placeholder {
+    width: 40px;
+    height: 40px;
+    background: #2a6f97;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(42,111,151,0.3);
+}
+
+.logo-cross {
+    color: white;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+/* логотип ТСПК — теперь без фона */
+.logo-tspk {
+    display: flex;
+    align-items: center;
+    /* фон и padding убрал */
+}
+
+.tspk-logo-img {
+    height: 45px;       
+    width: auto;
+    display: block;
+}
+
+/* разделитель × */
+.separator {
+    font-size: 32px;
+    color: #2a6f97;      
+    margin: 0 10px;
+    line-height: 1;
+}
+
+/* на мобилках чтобы норм было */
+@media (max-width: 600px) {
+    .logo {
+        gap: 8px;
+    }
+    
+    .logo-placeholder {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .logo-cross {
+        font-size: 20px;
+    }
+    
+    .tspk-logo-img {
+        height: 35px;     /* на мобилках чуть меньше */
+    }
+    
+    .separator {
+        font-size: 26px;
+        margin: 0 5px;
+    }
+}
+
+
+.schedule {
+    padding: 70px 0;
+    background: #f8fafc;
+    /* сначала хотел другой фон, но потом передумал */
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto 0;
+    /* чет думал сделать 3 колонки, но пусть сами подстраиваются */
+}
+
+.schedule-item {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 28px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    transition: all 0.3s ease;
+    border: 1px solid #e0e7ef;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    /* пробовал добавить бордер слева как в некоторых шаблонах, но забили */
+}
+
+/* псевдоэлемент для круга (пилил долго, чет с размерами не угадал сразу) */
+.schedule-item::before {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: -50px;
+    width: 150px;
+    height: 150px;
+    background-color: #2a6f97;
+    border-radius: 50%;
+    transform: scale(0);
+    transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+    z-index: -1;
+    opacity: 0.9;
+    /* сначала хотел градиент, но зачем усложнять */
+}
+
+.schedule-item:hover::before {
+    transform: scale(8); /* цифру подбирал экспериментально */
+}
+
+.schedule-item:hover {
+    border-color: #2a6f97;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(42,111,151,0.15);
+    /* тень четкая или нет? норм вроде */
+}
+
+.schedule-item:hover .schedule-time,
+.schedule-item:hover h3,
+.schedule-item:hover p {
+    color: white;
+    transition: color 0.3s;
+    /* на белом норм читается, проверял */
+}
+
+.schedule-time {
+    font-weight: 700;
+    color: #2a6f97;
+    font-size: 18px;
+    display: block;
+    margin-bottom: 12px;
+    transition: color 0.3s;
+    /* сначала было 16px, но мелковато */
+}
+
+.schedule-item h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #1e4f73;
+    transition: color 0.3s;
+}
+
+.schedule-item p {
+    color: #3a4a5c;
+    font-size: 15px;
+    line-height: 1.6;
+    transition: color 0.3s;
+    /* межстрочник увеличил, так лучше читается */
+}
+
+/* для мобилок */
+@media (max-width: 600px) {
+    .schedule-item {
+        padding: 25px 20px; 
+    }
+    
+    .schedule-time {
+        font-size: 16px; 
+    }
+    
+   
+}
+

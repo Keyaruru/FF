@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фестиваль Знакомство с профессией</title>
+    <!-- шрифт простой -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- иконки пригодятся -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- шапка сайта -->
+    <div class="header">
+        <div class="container">
+            <div class="header-row">
+                <div class="logo">
+                    <!-- временная заглушка под логотип фестиваля -->
+                    <div class="logo-placeholder">
+                    <span class="logo-cross"></span>
+                    </div>
+                    <span class="separator">×</span>
+                    <!-- логотип ТСПК (пока текст) -->
+                    <div class="logo-tspk">
+                        <img src="https://tspk.org/images/Shablon/Logo_TSPK__big_blue.png" alt="Логотип ТСПК" class="tspk-logo-img">
+                    </div>
+            </div>
+                <!-- меню простенькое -->
+                <div class="menu">
+                    <a href="#about">О фестивале</a>
+                    <a href="#comps">Компетенции</a>
+                    <a href="#contacts">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- главная секция -->
+    <div class="hero">
+        <div class="container">
+            <h1 class="hero-title">Фестиваль<br>«Знакомство с профессией»</h1>
+            <p class="hero-desc">Для школьников с ОВЗ. Помогаем выбрать дело по душе.</p>
+            <a href="#comps" class="hero-btn">Смотреть компетенции</a>
+        </div>
+    </div>
+
+    <!-- о фестивале -->
+    <div class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">О фестивале</h2>
+            <div class="about-row">
+                <div class="about-text">
+                    <p>Фестиваль проходит на базе ТСПК. Здесь школьники с ОВЗ могут попробовать себя в разных профессиях, пообщаться с преподавателями и студентами, понять, что им интересно.</p>
+                    <p>В программе: мастер-классы, экскурсии, общение с профессионалами. Всё бесплатно.</p>
+                </div>
+                <div class="about-img">
+                    <!-- тут потом фото вставлю -->
+                    <img src="https://sun9-17.userapi.com/s/v1/ig2/wUdUpMH_YjMDLK40j7mvpbnGNma0_ijPHmnkvnU_IeKfDKHbW-9ZigAq5THL5E3Oe94BZCVUiwiHASNM2y-4kNOd.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x426,720x480,1080x720,1280x853&from=bu&u=_Oyk38Z4o9Fs-UdK59pIl9Y1bDdiWA0z40VE_O3O8jQ&cs=640x0" alt="">
+                    <!-- <div style="background: #ccc; height: 200px; border-radius: 20px;"></div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="question-block">
+    <p>— А ты уже выбрал профессию?</p>
+    </div>
+
+<!-- компетенции (профессии) -->
+<div class="comps-grid" id="comps">
+
+    <div class="comp-card">
+        <i class="fas fa-paint-brush"></i>
+        <h3>Графический дизайн</h3>
+        <p>Основы композиции, работа с цветом, создание макетов в Canva и Photoshop.</p>
+    </div>
+
+    <div class="comp-card">
+        <i class="fas fa-code"></i>
+        <h3>Веб-разработка</h3>
+        <p>Знакомство с HTML и CSS, вёрстка простых страниц, создание визиток.</p>
+    </div>
+
+    <div class="comp-card">
+        <i class="fas fa-running"></i>
+        <h3>Физическая культура</h3>
+        <p>Подвижные игры, основы ЗОЖ, адаптивная физкультура для школьников.</p>
+    </div>
+
+    <div class="comp-card">
+        <i class="fas fa-child"></i>
+        <h3>Дошкольное образование</h3>
+        <p>Развивающие игры, работа с детьми, основы педагогики и психологии.</p>
+    </div>
+</div>
+
+<!-- программа фестиваля -->
+<div class="schedule" id="schedule">
+    <div class="container">
+        <h2 class="section-title">Программа фестиваля</h2>
+        <div class="schedule-grid">
+            <div class="schedule-item">
+                <span class="schedule-time">10:00 – 10:30</span>
+                <h3>Открытие</h3>
+                <p>Встреча участников, приветствие организаторов.</p>
+            </div>
+            <div class="schedule-item">
+                <span class="schedule-time">10:30 – 12:00</span>
+                <h3>Мастер-классы по компетенциям</h3>
+                <p>Знакомство с профессиями, пробные задания.</p>
+            </div>
+            <div class="schedule-item">
+                <span class="schedule-time">12:00 – 13:00</span>
+                <h3>Обед</h3>
+                <p>В столовой колледжа (бесплатно для участников).</p>
+            </div>
+            <div class="schedule-item">
+                <span class="schedule-time">13:00 – 14:30</span>
+                <h3>Экскурсия по колледжу</h3>
+                <p>Мастерские, лаборатории, общежитие.</p>
+            </div>
+            <div class="schedule-item">
+                <span class="schedule-time">14:30 – 15:30</span>
+                <h3>Вручение сертификатов</h3>
+                <p>Закрытие фестиваля, фотосессия.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="photo-block">
+    <h2 class="section-title">Как это было</h2>
+    <div class="photo-grid">
+        <img src="https://sun9-19.userapi.com/s/v1/ig2/dzY8TbKnkUaBzehdaApsbH3SorsKSmcVdUZYJu5Yucd5fjxdeqEenaJAB2GcXjY7YCor2sUOsA6exDnlWr-DuRWT.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=2560x0" alt="фото">
+        <img src="https://sun9-88.userapi.com/s/v1/ig2/cBxCow7cPHwZRiTO_9ZZGUbsK4Z_v_MaLmC_3S6LjDsLqisO2rbTeojGTEdeDdQmAuYib9QpamWLDoVCkLvJozu8.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=2560x0" alt="фото">
+        <img src="https://sun9-61.userapi.com/s/v1/ig2/Lc3oTRm9eYMbb0fBeCl8AqMhmTTOgsaM34UaP5X5WnwqAeQcEZCkDDsrhPbp_STgSbJQsHT-nvI8SR7AuOp9a_ae.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=2560x0" alt="фото">
+        <img src="https://sun9-27.userapi.com/s/v1/ig2/lIEFnKAaElxIy_ExF54cf_KVXMz0FECTxncul89vCfQ9gs7OY7i4z-qV_fHaXpY_08cxMqDwJ9-Toh_Nd-_gxliS.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,2560x1707&from=bu&cs=2560x0" alt="фото">
+    </div>
+</div>
+<div class="ask-block" id="contacts">
+    <h3>Остались вопросы?</h3>
+    <p>Напиши нам в VK — мы отвечаем быстро 😊</p>
+    <a href="https://vk.com/tspk63" class="vk-btn" target="_blank">
+        <i class="fab fa-vk"></i> Перейти в группу ТСПК
+    </a>
+</div>
+
+    <!-- подвал -->
+    <div class="footer">
+        <div class="container">
+            <p>© 2026 ТСПК. Фестиваль «Знакомство с профессией»</p>
+        </div>
+    </div>
+
+    <!-- скрипты потом -->
+    <script src="script.js"></script>
+</body>
+</html>
